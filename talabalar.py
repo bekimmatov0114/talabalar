@@ -9,3 +9,7 @@ def ochir(ism):
             talabalar.remove(t)
             return True
     return False
+
+
+def qidir(soz):
+    return [t for t in talabalar if soz.lower() in t["ism"].lower()]
